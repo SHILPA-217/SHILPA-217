@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi there 👋
 
-<!--
-**SHILPA-217/SHILPA-217** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center"> I'm Shilpa B </h1>
+<h3 align="center">A passionate Data Scientist from India</h3>
 
-Here are some ideas to get you started:
+- 🌱 I’m currently learning **Data Analytics**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 👨‍💻 All of my projects are available at [GitHub](https://github.com/SHILPA-217)
+
+- 📫 How to reach me **shilpabramhananda@gmail.com**
+
+<h3 align="left">Connect with me on LinkedIn : www.linkedin.com/in/shilpa-b-4b90352b6</h3>
+
+
+
+
+
